@@ -24,7 +24,7 @@ import { PaymentModal, type BookingSummary } from "@/components/PaymentModal";
 // Source: Ena Coach official schedule at aesthetic-coach-hub.lovable.app
 export const ROUTES: { origin: string; destination: string; fare: number }[] = [
   // From Ruiru
-  { origin: "Ruiru", destination: "Nairobi CBD", fare: 10 },
+  { origin: "Ruiru", destination: "Nairobi CBD", fare: 200 },
   { origin: "Ruiru", destination: "Mombasa", fare: 2800 },
   { origin: "Ruiru", destination: "Kwale", fare: 3000 },
   { origin: "Ruiru", destination: "Kilifi", fare: 3000 },
